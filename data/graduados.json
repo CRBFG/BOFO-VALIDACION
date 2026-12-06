@@ -1,0 +1,95 @@
+
+{
+  "programa": "Formación de Bomberos Forestales",
+  "promocion": "BOFO 2026",
+  "institucion": "Cruz Roja Boliviana",
+  "filial": "Guayaramerín",
+  "graduados": [
+    {
+      "codigo": "CRBFG-26-F7K9-X2",
+      "nombre": "Joelson Riquelme Cayllante Aguilera",
+      "tipo_acreditacion": "operativa",
+      "rol": "Jefe de Brigada Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-M4Q8-B6",
+      "nombre": "Josthin Sebasthian Gomez Castro",
+      "tipo_acreditacion": "operativa",
+      "rol": "Jefe de Brigada Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-T9W3-H5",
+      "nombre": "Asiel Zamir Díaz Mamani",
+      "tipo_acreditacion": "operativa",
+      "rol": "Jefe de Brigada Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-K2R7-P8",
+      "nombre": "Lidia Escalante Duarte",
+      "tipo_acreditacion": "operativa",
+      "rol": "Jefe de Brigada Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-V6N4-C9",
+      "nombre": "Fabricio Romero Saucedo",
+      "tipo_acreditacion": "operativa",
+      "rol": "Bombero Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-J8D5-R3",
+      "nombre": "Nairana Mendez Poñe",
+      "tipo_acreditacion": "operativa",
+      "rol": "Jefe de Brigada Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-W3L7-G4",
+      "nombre": "Antony Alexander Quispe Aduviri",
+      "tipo_acreditacion": "operativa",
+      "rol": "Bombero Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-P5X2-M8",
+      "nombre": "Benjamin Villarreal Yama",
+      "tipo_acreditacion": "operativa",
+      "rol": "Bombero Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-Z6H3-N9",
+      "nombre": "Josue Navi Cabina",
+      "tipo_acreditacion": "operativa",
+      "rol": "Bombero Forestal",
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-R8T4-K6",
+      "nombre": "Téc. Sup. Silvestre Mauricio Melgar Coimbra",
+      "tipo_acreditacion": "institucional",
+      "rol": "Equipo de formación",
+      "funciones": [
+        "Instructor de Bomberos Forestales",
+        "Coordinador de Operaciones Forestales"
+      ],
+      "estado": "vigente"
+    },
+    {
+      "codigo": "CRBFG-26-H5V9-Q3",
+      "nombre": "Daniel Nils Cajareico Gonzáles",
+      "tipo_acreditacion": "institucional",
+      "rol": "Equipo de formación",
+      "funciones": [
+        "Instructor de Bomberos Forestales",
+        "Coordinador de Operaciones Forestales"
+      ],
+      "estado": "vigente"
+    }
+  ]
+}
+

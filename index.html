@@ -4,79 +4,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema de validación de certificados BOFO 2026">
-    <title>Validación de Certificados | BOFO 2026</title>
+
+    <meta name="theme-color" content="#b5122b">
+    <meta name="description" content="Consulta y validación de acreditaciones del Curso de Formación de Bomberos Forestales BOFO 2026.">
+
+    <title>Validación BOFO 2026 | Cruz Roja Boliviana</title>
 
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
 
-    <main class="contenedor">
+    <header class="encabezado">
+        <div class="contenedor encabezado-contenido">
 
-        <header class="encabezado">
-            <div class="logos">
-                <img src="img/logo-cruz-roja.jpg" alt="Cruz Roja Boliviana">
-                <img src="img/logo-municipio.png" alt="Gobierno Municipal de Guayaramerín">
+            <div class="identidad">
+                <img
+                    src="img/logo-cruz-roja.jpg"
+                    alt="Cruz Roja Boliviana"
+                    class="logo"
+                >
+
+                <div>
+                    <h1>CRUZ ROJA BOLIVIANA</h1>
+                    <p>Filial Guayaramerín</p>
+                </div>
             </div>
 
-            <p class="institucion">CRUZ ROJA BOLIVIANA · FILIAL GUAYARAMERÍN</p>
-            <h1>Validación de certificados</h1>
-            <p class="subtitulo">Curso de Formación de Bomberos Forestales</p>
-            <span class="promocion">PROMOCIÓN BOFO 2026</span>
-        </header>
+            <div class="encabezado-sistema">
+                <span>SISTEMA DE ACREDITACIONES</span>
+                <strong>BOFO 2026</strong>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="contenedor">
 
         <section class="consulta">
-            <h2>Verificar acreditación</h2>
-            <p>
-                Ingresa los datos solicitados para comprobar
-                la autenticidad del certificado.
-            </p>
+
+            <div class="consulta-titulo">
+                <span class="etiqueta">PROMOCIÓN 2026</span>
+
+                <h2>Validación de acreditaciones</h2>
+
+                <p>
+                    Introduzca el código de acreditación que aparece
+                    en el certificado para consultar el registro
+                    institucional correspondiente.
+                </p>
+            </div>
 
             <form id="formulario-validacion">
 
                 <label for="codigo">
                     Código de acreditación
                 </label>
-                <input
-                    type="text"
-                    id="codigo"
-                    placeholder="Ej. BOFO-2026-0001"
-                    required
-                >
 
-                <label for="ci">
-                    Número de cédula de identidad
-                </label>
-                <input
-                    type="text"
-                    id="ci"
-                    placeholder="Ingresa tu número de CI"
-                    inputmode="numeric"
-                    autocomplete="off"
-                    required
-                >
+                <div class="campo-consulta">
 
-                <button type="submit">
-                    Verificar certificado
-                </button>
+                    <input
+                        type="text"
+                        id="codigo"
+                        name="codigo"
+                        placeholder="BOFO-2026-0001"
+                        autocomplete="off"
+                        autocapitalize="characters"
+                        required
+                    >
+
+                    <button type="submit" id="btn-verificar">
+                        Consultar
+                    </button>
+
+                </div>
+
+                <small>
+                    También puede acceder directamente escaneando
+                    el código QR del certificado.
+                </small>
 
             </form>
 
-            <div id="resultado" aria-live="polite"></div>
         </section>
 
-        <footer>
-            <p>Equipo de Formación BOFO 2026</p>
-            <p>Silvestre Mauricio Melgar Coimbra</p>
-            <p>Daniel Nils Cajareico Gonzáles</p>
-            <p class="pie">
-                Sistema de validación digital de certificados.
+        <section
+            id="resultado"
+            class="resultado"
+            aria-live="polite"
+            aria-atomic="true"
+        ></section>
+
+        <section class="nota-institucional">
+            <span class="nota-icono">✓</span>
+
+            <p>
+                Sistema de consulta de acreditaciones del Curso de
+                Formación de Bomberos Forestales, emitidas por la
+                Cruz Roja Boliviana, Filial Guayaramerín.
             </p>
-        </footer>
+        </section>
 
     </main>
 
+    <footer class="pie">
+        <div class="contenedor">
+
+            <p>
+                <strong>CRUZ ROJA BOLIVIANA</strong>
+                · Filial Guayaramerín
+            </p>
+
+            <p>
+                Sistema de Validación de Acreditaciones
+                · Promoción BOFO 2026
+            </p>
+
+            <div class="equipo-formacion">
+                <span>EQUIPO DE FORMACIÓN BOFO 2026</span>
+                <p>Téc. Sup. Silvestre Mauricio Melgar Coimbra</p>
+                <p>Daniel Nils Cajareico Gonzáles</p>
+            </div>
+
+        </div>
+    </footer>
+
     <script src="js/app.js"></script>
+
 </body>
 </html>
