@@ -1,0 +1,180 @@
+
+:root {
+    --rojo: #a91e26;
+    --rojo-oscuro: #851820;
+    --texto: #292929;
+    --gris: #707070;
+    --fondo: #f4f5f6;
+    --borde: #e5e5e5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    min-height: 100vh;
+    padding: 20px 12px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.06);
+}
+
+.encabezado {
+    text-align: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.logos img {
+    width: 82px;
+    height: 76px;
+    object-fit: contain;
+}
+
+.institucion {
+    color: var(--rojo);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 7vw, 34px);
+    margin: 12px 0 8px;
+    line-height: 1.15;
+}
+
+.subtitulo {
+    color: var(--gris);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.promocion {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--rojo);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.consulta {
+    width: 100%;
+    max-width: 470px;
+    margin: 28px auto;
+}
+
+.consulta h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 9px;
+}
+
+.consulta > p {
+    color: var(--gris);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px;
+    border: 1px solid #d5d5d5;
+    border-radius: 7px;
+    font-size: 16px;
+    background: #fff;
+}
+
+input:focus {
+    outline: 2px solid rgba(169,30,38,.2);
+    border-color: var(--rojo);
+}
+
+button {
+    width: 100%;
+    min-height: 50px;
+    margin-top: 24px;
+    padding: 14px;
+    background: var(--rojo);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--rojo-oscuro);
+}
+
+#resultado {
+    margin-top: 20px;
+}
+
+footer {
+    border-top: 1px solid var(--borde);
+    padding-top: 22px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.pie {
+    color: #888;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+@media (min-width: 600px) {
+    body {
+        padding: 40px 20px;
+    }
+
+    .contenedor {
+        padding: 40px;
+    }
+
+    .logos img {
+        width: 100px;
+        height: 90px;
+    }
+
+    .consulta {
+        margin: 38px auto;
+    }
+}

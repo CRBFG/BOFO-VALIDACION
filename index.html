@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de validación de certificados BOFO 2026">
+    <title>Validación de Certificados | BOFO 2026</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <div class="logos">
+                <img src="img/logo-cruz-roja.jpg" alt="Cruz Roja Boliviana">
+                <img src="img/logo-municipio.png" alt="Gobierno Municipal de Guayaramerín">
+            </div>
+
+            <p class="institucion">CRUZ ROJA BOLIVIANA · FILIAL GUAYARAMERÍN</p>
+            <h1>Validación de certificados</h1>
+            <p class="subtitulo">Curso de Formación de Bomberos Forestales</p>
+            <span class="promocion">PROMOCIÓN BOFO 2026</span>
+        </header>
+
+        <section class="consulta">
+            <h2>Verificar acreditación</h2>
+            <p>
+                Ingresa los datos solicitados para comprobar
+                la autenticidad del certificado.
+            </p>
+
+            <form id="formulario-validacion">
+
+                <label for="codigo">
+                    Código de acreditación
+                </label>
+                <input
+                    type="text"
+                    id="codigo"
+                    placeholder="Ej. BOFO-2026-0001"
+                    required
+                >
+
+                <label for="ci">
+                    Número de cédula de identidad
+                </label>
+                <input
+                    type="text"
+                    id="ci"
+                    placeholder="Ingresa tu número de CI"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">
+                    Verificar certificado
+                </button>
+
+            </form>
+
+            <div id="resultado" aria-live="polite"></div>
+        </section>
+
+        <footer>
+            <p>Equipo de Formación BOFO 2026</p>
+            <p>Silvestre Mauricio Melgar Coimbra</p>
+            <p>Daniel Nils Cajareico Gonzáles</p>
+            <p class="pie">
+                Sistema de validación digital de certificados.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
